@@ -1,1 +1,15 @@
 /.project
+
+# R / RStudio history, session data, and user files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*-Ex.R
+
+# Output & temporary files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
